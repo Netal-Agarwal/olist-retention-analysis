@@ -248,5 +248,8 @@ data/processed/*
 # Office / Power BI lock and temp files (e.g. ~$report.docx)
 ~$*
 
+# Personal interview prep (Phase 9): never committed.
+private/
+
 # NOTE: .pbix files, outputs/ and reports/ are intentionally NOT ignored —
 # they are project deliverables and should be committed.
